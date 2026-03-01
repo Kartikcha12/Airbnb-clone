@@ -1,0 +1,33 @@
+<% layout("/layouts/boilerplate")%>
+<body >
+  <style>
+    .heading{
+      padding-top: 1rem;
+      font-size: 2rem;
+      
+    }
+  </style>
+   
+    <div class="index">
+      <div  class="heading "> <b>All Listings</b></div>
+<div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1 mt-3">
+<%for(user of data){%>
+<div class="card col listing-card" style="width: 20rem;"><a href="/listing/<%=user._id%>" class="listing-link">
+  <img
+   src="<%=user.image.url%>" 
+   class="card-img-top" alt="listing img" style="height:20rem">
+  <div class="card-img-overlay"></div>
+  <div class="card-body ">
+    <p class="card-text"><b><%=user.title%></b><br>
+     &#8377; <%=(user.price||0).toLocaleString("en-IN")%> /night
+    </p>
+  </div>
+  </a>
+</div>
+<%}%>
+
+</div>
+
+
+</div>
+</body>

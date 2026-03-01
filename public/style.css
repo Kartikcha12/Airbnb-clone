@@ -1,0 +1,129 @@
+body{
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.main-content{
+    flex-grow:1;
+}
+
+.container{
+
+    flex:1;
+}
+  .navbar{
+    height: 5rem;
+   background-color:white
+}
+
+.fa-compass{
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link{
+    color:#222222 !important;
+} 
+
+/* footer */
+
+
+ .f-link,.f-text{
+    display:flex;
+    justify-content: center;
+    vertical-align: middle;
+    align-items: center;
+}
+.link{
+     text-decoration: none;
+    color:hsl(0, 0%, 13%);
+}
+.link:hover{
+    text-decoration: underline;
+}
+.footer{
+    
+    text-align: center;
+    height:8rem;
+    background-color :#ebebeb;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items:space-evenly;
+}
+
+.f-link,.icons,.f-text{
+    width:100%;
+}
+
+.icons{
+    font-size: 1.2rem;
+    margin-right: 2rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.f-text{
+    display: flex;
+    align-items: center;
+}
+
+/* cards */
+
+.listing-card{
+    border:none !important;
+    margin-bottom:2rem;
+    
+}
+
+.card-img-top{
+    border-radius: 1rem !important;
+    width:100%;
+    object-fit: cover !important;
+}
+
+.card-body{
+    padding:0 !important;
+    
+}
+
+.card-text{
+    text-decoration: none !important;
+   font-weight:400 !important;
+}
+
+
+.listing-link{
+      text-decoration: none !important;
+      color:#222222;
+      opacity: 1;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.2 !important;
+    background-color: white;
+}   
+
+/* new */
+.add-btn{
+    background-color: #fe424d !important;
+    border:none !important;
+}
+
+/* edit */
+
+.edit-btn{
+    background-color: #fe424d !important;
+    border:none !important;
+}
+
+/* show */
+
+.show-image{
+    height:30vh;
+}

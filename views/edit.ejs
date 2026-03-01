@@ -1,0 +1,62 @@
+<% layout("/layouts/boilerplate")%>
+<body>
+   <br>
+   <div class="row">
+      <div class=" col-8 offset-2">
+    <h3>Edit your Listing</h3>
+     <form method="post" action="/listing/<%=data._id%>?_method=PUT" novalidate class="needs-validation" enctype="multipart/form-data">
+    <div class="mb-3">
+        <label for="title" class="form-label">Title</label>
+     <input type="text"  name="title" value="<%=data.title%>" class="form-control" required>
+     <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div class="invalid-feedback">
+        Please choose a username.
+      </div>
+     </div>
+     <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+     <textarea type="text" rows="5" columns="8" name="description" class="form-control" required><%=data.description%></textarea>
+     <div class="invalid-feedback">
+        Please enter a short description
+      </div>
+   </div>
+     <div class="row">
+     <div class="mb-3 col-md-4">
+        <label for="Price" class="form-label">Price</label>
+     <input type="number" value="<%=data.price%>" name="price" class="form-control" required>
+     <div class="invalid-feedback">
+        Price should be valid
+      </div>
+     </div>
+      <div class="mb-3 col-md-8">
+        <label for="country" class="form-label">Country</label>
+     <input type="text" value="<%=data.country%>" name="country" class="form-control" required>
+     <div class="invalid-feedback">
+        Country should be valid 
+      </div>
+    </div>
+    </div>
+     <div class="mb-3">
+        <label for="image" class="form-label">Upload New Image</label>
+     <input type="file"  name="image" class="form-control">
+     <div class="invalid-feedback">
+        Please enter the valid link for image
+      </div>
+     </div>
+     <div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+     <input type="text" value="<%=data.location%>" name="location" class="form-control" required>
+      <div class="invalid-feedback">
+        location should be valid 
+      </div>
+     </div>
+     
+    <br>
+      <button class=" btn btn-dark edit-btn">Edit</button>
+      </form>
+      </div>
+   </div>
+   <script src="/script.js"></script>
+</body>
